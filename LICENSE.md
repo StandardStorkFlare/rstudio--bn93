@@ -1,4 +1,4 @@
-# 
+# MathType for PC | MathType for Windows advanced Plugin: matrix-operations & numerical-computation is the best MathType for PC | MathType for Windows plugin, featuring
 
 
 
